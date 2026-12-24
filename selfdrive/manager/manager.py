@@ -47,7 +47,15 @@ def manager_init() -> None:
     ("DisengageOnAccelerator", "0"),
     ("GsmMetered", "1"),
     ("HasAcceptedTerms", "0"),
-    ("LanguageSetting", "main_en"),
+    # 雅阁2022中文简洁版预设（2026-12-24）：
+    # 汉化：默认简体中文界面（翻译文件 main_zh-CHS 随 d2 自带）；
+    # 简洁：实验模式/实验纵向默认关，非必要功能不打扰；
+    # 雅阁专用：公制单位、横向版（纵向用原车ACC全速跟车，
+    # 保留原车CMBS/AEB），dp_alka 默认关（见下方默认值）。
+    ("LanguageSetting", "main_zh-CHS"),
+    ("IsMetric", "1"),
+    ("ExperimentalMode", "0"),
+    ("ExperimentalLongitudinalEnabled", "0"),
     ("OpenpilotEnabledToggle", "1"),
     ("LongitudinalPersonality", str(log.LongitudinalPersonality.standard)),
     ("DisableUpdates", "1"),
